@@ -25,5 +25,5 @@ email-validator==2.1.0
 # للاختبارات
 pytest==7.4.3
 pytest-flask==1.3.0
-requests==2.31.0
+requests==2.34.2
 
